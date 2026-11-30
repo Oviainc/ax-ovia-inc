@@ -1,4 +1,60 @@
-> **Ovia Inc fork** — We maintain this fork of [google/ax](https://github.com/google/ax), Google's open agentic orchestrator (Agent Executor). We evaluate orchestration patterns for multi-agent systems against our own deployments. Upstream credit: Google. License: Apache-2.0 (see LICENSE). The upstream project is documented below.
+# Ovia Inc — AX, Agent Executor (fork of google/ax)
+
+![Ovia Inc — the AX axolotl, mascot of Google's Agent Executor, from the upstream repository's own assets](assets/axolotl.svg)
+
+We maintain this fork of [google/ax](https://github.com/google/ax), AX (Agent Executor): Google's open agentic orchestrator, a declarative runtime that sandboxes agentic tasks and runs them at scale. Upstream credit: Google. Licence: Apache-2.0 (see LICENSE).
+
+**Our main site:** https://oviainc.github.io/ai-services/
+
+**Upstream repository:** https://github.com/google/ax
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+## What this is
+
+The declarative orchestration seat of the agent operations shelf in our collection:
+
+- The complete upstream project at the fork point: a high-throughput, declarative orchestrator for autonomous agent workloads in a cluster, built on Agent Substrate for sandboxed execution and designed, in the upstream text's own terms, to run billions of tasks per cluster.
+- A Kubernetes-shaped declaration model: a task is declared with workspaces and gateway specifications, and AX sandboxes it, wires up its workspace, fences its network, and helps run it at scale.
+- The runtime surface the upstream documents: workspaces, tasks, and gateways over a gRPC control plane, written in Go.
+- A stated maturity warning, carried in the upstream README itself: core concepts, protocols, and specifications are still being refined, with major breaking changes likely before a stable release.
+- Upstream carries about 15,000 stars at the time of this pass.
+
+## Story
+
+Agent frameworks answer how an agent decides; AX answers the layer underneath, how declared agent work gets sandboxed, networked, and run when the count of tasks stops being small. Google published the project as its open agentic orchestrator, and we forked it on September 21, 2026, at the snapshot recorded by merge base d8ed0fe, into the agent operations shelf. The seat it fills is the cluster-scale runtime reference: the declaration shape (workspaces, gateways, tasks) against which the collection's smaller harnesses and single-machine runtimes get compared.
+
+What we evaluate here:
+
+- **The declaration model**: workspaces and gateway specifications as the unit of agent work, against the harness patterns used elsewhere in the collection.
+- **Sandbox and fencing behaviour**: what a running task can and cannot reach, verified against the gateway specification the task declares.
+- **Throughput shape**: task startup and scheduling behaviour at rising concurrency, read against the upstream scale claims rather than taken from them.
+- **Drift and maturity**: the fork stands 186 commits behind upstream, and upstream warns of breaking change; evaluation reads this snapshot as a pattern reference, not a deployment base.
+
+Where the project fits our work:
+
+- **AI agents**, direct fit: the runtime layer for declared, sandboxed agent work at cluster scale.
+- **Context engineering**: the workspace declaration is context made explicit: repositories, branches, and network reach stated before a task runs.
+- **Business intelligence and data**: task and run records are the raw material of operations reporting; the evaluation covers what the runtime exposes.
+- **Virtual production**: batch agent workloads, such as frame or asset processing declared as tasks, are the shape AX targets; the evaluation covers that fit.
+
+## Languages
+
+Upstream ships no translated README editions in this repository, so the French and Spanish editions of the Ovia section follow here; the upstream body below stands in its original English.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout. AX, l'Agent Executor de Google, figure sur l'étagère des opérations d'agents de notre collection comme la référence d'orchestration déclarative : une tâche est déclarée avec ses espaces de travail et ses passerelles, puis AX l'isole dans un bac à sable, branche son espace de travail, encadre son réseau et l'exécute à grande échelle. Nous évaluons le modèle de déclaration, le comportement du bac à sable et la forme du débit, à la lumière des avertissements de maturité que le projet publie lui-même.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin. AX, el Agent Executor de Google, está en el estante de operaciones de agentes de nuestra colección como la referencia de orquestación declarativa: una tarea se declara con sus espacios de trabajo y sus puertas de enlace, y AX la aísla en un entorno controlado, conecta su espacio de trabajo, delimita su red y la ejecuta a gran escala. Evaluamos el modelo de declaración, el comportamiento del aislamiento y la forma del rendimiento, a la luz de las advertencias de madurez que el propio proyecto publica.
+
+## Modifications by Ovia Inc
+
+Documentation only. Upstream code and content are unchanged from the fork point, except for documentation notes added before this pass: a short fork reference note, replaced by this expanded treatment (Ovia section, story, language editions, and repository details) on November 30, 2026. Where a later commit in this repository says otherwise, that commit governs.
 
 <h1>
   <img src="assets/axolotl.svg" width="70" align="absmiddle" alt="AX axolotl">
