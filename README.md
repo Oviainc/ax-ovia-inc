@@ -10,7 +10,7 @@ We maintain this fork of [google/ax](https://github.com/google/ax), AX (Agent Ex
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 ## What this is
 
@@ -46,11 +46,11 @@ Upstream ships no translated README editions in this repository, so the French a
 
 ### OVIA en français
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout. AX, l'Agent Executor de Google, figure sur l'étagère des opérations d'agents de notre collection comme la référence d'orchestration déclarative : une tâche est déclarée avec ses espaces de travail et ses passerelles, puis AX l'isole dans un bac à sable, branche son espace de travail, encadre son réseau et l'exécute à grande échelle. Nous évaluons le modèle de déclaration, le comportement du bac à sable et la forme du débit, à la lumière des avertissements de maturité que le projet publie lui-même.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. AX, l'Agent Executor de Google, figure sur l'étagère des opérations d'agents de notre collection comme la référence d'orchestration déclarative : une tâche est déclarée avec ses espaces de travail et ses passerelles, puis AX l'isole dans un bac à sable, branche son espace de travail, encadre son réseau et l'exécute à grande échelle. Nous évaluons le modèle de déclaration, le comportement du bac à sable et la forme du débit, à la lumière des avertissements de maturité que le projet publie lui-même.
 
 ### OVIA en español
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin. AX, el Agent Executor de Google, está en el estante de operaciones de agentes de nuestra colección como la referencia de orquestación declarativa: una tarea se declara con sus espacios de trabajo y sus puertas de enlace, y AX la aísla en un entorno controlado, conecta su espacio de trabajo, delimita su red y la ejecuta a gran escala. Evaluamos el modelo de declaración, el comportamiento del aislamiento y la forma del rendimiento, a la luz de las advertencias de madurez que el propio proyecto publica.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin. AX, el Agent Executor de Google, está en el estante de operaciones de agentes de nuestra colección como la referencia de orquestación declarativa: una tarea se declara con sus espacios de trabajo y sus puertas de enlace, y AX la aísla en un entorno controlado, conecta su espacio de trabajo, delimita su red y la ejecuta a gran escala. Evaluamos el modelo de declaración, el comportamiento del aislamiento y la forma del rendimiento, a la luz de las advertencias de madurez que el propio proyecto publica.
 
 ## Modifications by Ovia Inc
 
